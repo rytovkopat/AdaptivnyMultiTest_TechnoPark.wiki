@@ -15,5 +15,5 @@
 5* Выданные вопросы (Tasks)
 ***
 
-Состав этих сущностей представлен на диаграмме (ниже, опубликую позднее):
+Состав этих сущностей представлен на диаграмме ниже:
 ![ER-диаграмма базы данных проекта](https://github.com/rytovkopat/AdaptivnyMultiTest_TechnoPark/blob/documentation/Adaptive%20Testing%20Software%20Database%20-%20ER.png)
