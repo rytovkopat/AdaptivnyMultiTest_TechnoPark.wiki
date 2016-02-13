@@ -16,3 +16,4 @@
 ***
 
 Состав этих сущностей представлен на диаграмме (ниже, опубликую позднее):
+![ER-диаграмма базы данных проекта](https://github.com/rytovkopat/AdaptivnyMultiTest_TechnoPark/blob/documentation/Adaptive%20Testing%20Software%20Database%20-%20ER.png)
